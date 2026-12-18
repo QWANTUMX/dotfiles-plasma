@@ -1,0 +1,11 @@
+*.cache/
+*.log
+*.bak
+*.tmp
+*~
+kwallet*
+*secret*
+*token*
+*cookie*
+*session*
+recentdocuments*
